@@ -1,0 +1,132 @@
+{
+ "record_masked": {
+  "entity_id": "E4001",
+  "name": "Meera Joshi",
+  "track": "onboarding",
+  "manager": "R. Mehta",
+  "jd_id": "JD-BE-L2",
+  "jd_version": null,
+  "joining_date": "2026-12-14",
+  "plan_start": "2026-12-21",
+  "weekly_study_hours_requested": -6,
+  "resume": {
+   "experience_years": 3,
+   "text": "Meera Joshi, mobile [PHONE_MASKED], [EMAIL_MASKED] PAN [PAN_MASKED]. Backend developer with Java and SQL experience.",
+   "skills": {
+    "Java": 9,
+    "SQL": 3
+   }
+  },
+  "interview_feedback": {
+   "date": "2026-12-20",
+   "panel": [
+    "R. Mehta"
+   ],
+   "verdict": "Strong hire; Reject - do not proceed",
+   "positives": [
+    "Excellent Java depth"
+   ],
+   "gaps": [
+    {
+     "text": "Candidate not suitable for the role",
+     "severity": 3
+    }
+   ]
+  },
+  "week1_unsaid_notes": [
+   {
+    "note_id": "W1-1",
+    "date": "2026-12-01",
+    "text": "Please share my Aadhaar [AADHAAR_MASKED] for verification; call me on [PHONE_MASKED]."
+   }
+  ],
+  "shift_type": "general",
+  "gender": "female"
+ },
+ "gate": {
+  "entity_id": "E4001",
+  "status": "quarantined",
+  "checks": [
+   {
+    "check": "Schema and types",
+    "status": "FAIL",
+    "detail": "missing keys: ['consent']; wrong types: []"
+   },
+   {
+    "check": "Mandatory fields",
+    "status": "FAIL",
+    "detail": "empty mandatory fields: ['jd_version']"
+   },
+   {
+    "check": "JD / rubric version",
+    "status": "FAIL",
+    "detail": "JD-BE-L2: version missing"
+   },
+   {
+    "check": "Value ranges and dates",
+    "status": "FAIL",
+    "detail": "skill 'Java' level 9 outside 0-5; weekly_study_hours_requested -6 outside 0-20"
+   },
+   {
+    "check": "Feedback consistency",
+    "status": "FAIL",
+    "detail": "interview verdict is contradictory: 'Strong hire; Reject - do not proceed'; interview date 2026-12-20 is after joining date 2026-12-14; Week-1 note W1-1 dated 2026-12-01 is before joining date 2026-12-14"
+   },
+   {
+    "check": "Schedule feed (HRMS)",
+    "status": "FAIL",
+    "detail": "no HRMS calendar / capacity feed for this employee"
+   },
+   {
+    "check": "DPDP consent and purpose",
+    "status": "FAIL",
+    "detail": "consent or purpose missing"
+   },
+   {
+    "check": "PII scan",
+    "status": "FAIL",
+    "detail": "sensitive government IDs exposed {'pan': 1, 'aadhaar': 1}; other PII {'email': 1, 'phone': 2}"
+   }
+  ],
+  "n_fail": 8,
+  "n_warn": 0,
+  "pii_findings": [
+   {
+    "path": "resume.text",
+    "type": "pan",
+    "count": 1
+   },
+   {
+    "path": "resume.text",
+    "type": "email",
+    "count": 1
+   },
+   {
+    "path": "resume.text",
+    "type": "phone",
+    "count": 1
+   },
+   {
+    "path": "week1_unsaid_notes[0].text",
+    "type": "aadhaar",
+    "count": 1
+   },
+   {
+    "path": "week1_unsaid_notes[0].text",
+    "type": "phone",
+    "count": 1
+   }
+  ],
+  "fallback": {
+   "queue": "L&D partner manual-review queue",
+   "notified": [
+    "L&D partner",
+    "reporting manager"
+   ],
+   "action": "No personalised plan generated; no features computed; record frozen until corrected and resubmitted.",
+   "baseline_modules": [
+    "MOD-SEC-01 Security and data privacy basics (DPDP)"
+   ]
+  }
+ }
+}

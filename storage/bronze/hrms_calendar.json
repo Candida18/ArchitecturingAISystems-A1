@@ -1,0 +1,63 @@
+{
+ "source": "hrms_calendar",
+ "category": "Schedule and workload signals",
+ "ingested_at": "2026-12-06T17:16:57",
+ "run_id": "RUN-20261206-171657-2527",
+ "checksum": "81cd0563bfae67b8bdc856256a236695cb61e6cd20b6d9b49b89dbf0fbe8bf95",
+ "record_count": 3,
+ "payload": {
+  "E1001": {
+   "weekly_learning_hours": 6,
+   "shift_type": "general",
+   "leave_windows": [
+    {
+     "name": "Approved leave",
+     "start": "2026-12-24",
+     "end": "2026-12-31",
+     "hours_per_week": 0
+    }
+   ],
+   "high_load_windows": [
+    {
+     "name": "Year-end billing close",
+     "start": "2027-01-04",
+     "end": "2027-01-08",
+     "hours_per_week": 3
+    }
+   ]
+  },
+  "E2001": {
+   "weekly_learning_hours": 5,
+   "shift_type": "rotational",
+   "leave_windows": [],
+   "high_load_windows": [
+    {
+     "name": "Night-shift rotation week",
+     "start": "2026-12-07",
+     "end": "2026-12-11",
+     "hours_per_week": 3
+    }
+   ]
+  },
+  "E3001": {
+   "weekly_learning_hours": 10,
+   "shift_type": "general",
+   "leave_windows": [
+    {
+     "name": "Approved leave",
+     "start": "2026-12-24",
+     "end": "2026-12-25",
+     "hours_per_week": 0
+    }
+   ],
+   "high_load_windows": [
+    {
+     "name": "Sprint demo week",
+     "start": "2027-01-11",
+     "end": "2027-01-15",
+     "hours_per_week": 3
+    }
+   ]
+  }
+ }
+}

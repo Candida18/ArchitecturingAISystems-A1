@@ -1,0 +1,512 @@
+{
+  "modules": [
+    {
+      "module_id": "MOD-SEC-01",
+      "title": "Security and data privacy basics (DPDP)",
+      "hours": 3,
+      "skills": {
+        "Security & Privacy": 2
+      },
+      "prerequisites": [],
+      "mandatory": true,
+      "description": "Security and data privacy basics (DPDP)",
+      "eval": {
+        "template_id": "RT-QUIZ",
+        "template_version": "3.0",
+        "task": "Scenario assessment on handling customer PII for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "A. Rao (Security)"
+      }
+    },
+    {
+      "module_id": "MOD-JAVA-02",
+      "title": "Advanced Java concurrency and performance",
+      "hours": 10,
+      "skills": {
+        "Java": 4
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Advanced Java concurrency and performance",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Fix a thread-contention defect in a sample service for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "V. Kulkarni (Java SME)"
+      }
+    },
+    {
+      "module_id": "MOD-JAVA-03",
+      "title": "Java service architecture patterns",
+      "hours": 10,
+      "skills": {
+        "Java": 5
+      },
+      "prerequisites": [
+        "MOD-JAVA-02"
+      ],
+      "mandatory": false,
+      "description": "Java service architecture patterns",
+      "eval": {
+        "template_id": "RT-REVIEW",
+        "template_version": "1.2",
+        "task": "Present an architecture review of a billing service for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "V. Kulkarni (Java SME)"
+      }
+    },
+    {
+      "module_id": "MOD-SQL-01",
+      "title": "SQL foundations for services",
+      "hours": 6,
+      "skills": {
+        "SQL": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "SQL foundations for services",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Write and explain 5 reporting queries on the billing schema for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "S. Iyer (Data SME)"
+      }
+    },
+    {
+      "module_id": "MOD-SQL-02",
+      "title": "SQL performance tuning workshop",
+      "hours": 8,
+      "skills": {
+        "SQL": 4,
+        "SQL Performance Tuning": 3
+      },
+      "prerequisites": [
+        "MOD-SQL-01"
+      ],
+      "mandatory": false,
+      "description": "SQL performance tuning workshop",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Tune 3 slow queries and justify index choices for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "S. Iyer (Data SME)"
+      }
+    },
+    {
+      "module_id": "MOD-SQL-03",
+      "title": "Advanced tuning and execution plans",
+      "hours": 8,
+      "skills": {
+        "SQL Performance Tuning": 4
+      },
+      "prerequisites": [
+        "MOD-SQL-02"
+      ],
+      "mandatory": false,
+      "description": "Advanced tuning and execution plans",
+      "eval": {
+        "template_id": "RT-REVIEW",
+        "template_version": "1.2",
+        "task": "Review an execution plan and propose a tuning strategy for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "S. Iyer (Data SME)"
+      }
+    },
+    {
+      "module_id": "MOD-API-01",
+      "title": "REST API design and OpenAPI",
+      "hours": 6,
+      "skills": {
+        "REST APIs": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "REST API design and OpenAPI",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Design an OpenAPI spec for a billing endpoint for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "V. Kulkarni (Java SME)"
+      }
+    },
+    {
+      "module_id": "MOD-BILL-01",
+      "title": "Billing domain primer",
+      "hours": 5,
+      "skills": {
+        "Billing Domain": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Billing domain primer",
+      "eval": {
+        "template_id": "RT-QUIZ",
+        "template_version": "3.0",
+        "task": "Scenario assessment on invoicing and reconciliation for {context}",
+        "reviewer_role": "Manager",
+        "reviewer": ""
+      }
+    },
+    {
+      "module_id": "MOD-BATCH-01",
+      "title": "Legacy BatchCtl and month-end jobs",
+      "hours": 6,
+      "skills": {
+        "Legacy Batch Tooling": 3
+      },
+      "prerequisites": [
+        "MOD-BILL-01"
+      ],
+      "mandatory": false,
+      "description": "Legacy BatchCtl and month-end jobs",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Rerun and document a failed month-end job using BatchCtl for {context}",
+        "reviewer_role": "Manager",
+        "reviewer": ""
+      }
+    },
+    {
+      "module_id": "MOD-DOC-01",
+      "title": "Runbooks and handoff documentation",
+      "hours": 3,
+      "skills": {
+        "Process Documentation": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Runbooks and handoff documentation",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Produce a runbook for an undocumented handoff for {context}",
+        "reviewer_role": "Manager",
+        "reviewer": ""
+      }
+    },
+    {
+      "module_id": "MOD-STK-01",
+      "title": "Stakeholder communication for engineers",
+      "hours": 4,
+      "skills": {
+        "Stakeholder Management": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Stakeholder communication for engineers",
+      "eval": {
+        "template_id": "RT-QUIZ",
+        "template_version": "3.0",
+        "task": "Scenario assessment on status updates with finance stakeholders for {context}",
+        "reviewer_role": "Manager",
+        "reviewer": ""
+      }
+    },
+    {
+      "module_id": "MOD-SD-01",
+      "title": "System design fundamentals",
+      "hours": 10,
+      "skills": {
+        "System Design": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "System design fundamentals",
+      "eval": {
+        "template_id": "RT-REVIEW",
+        "template_version": "1.2",
+        "task": "Design review of a high-volume billing component for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "D. Menon (Architect)"
+      }
+    },
+    {
+      "module_id": "MOD-SD-02",
+      "title": "Designing for scale: design reviews",
+      "hours": 10,
+      "skills": {
+        "System Design": 4
+      },
+      "prerequisites": [
+        "MOD-SD-01"
+      ],
+      "mandatory": false,
+      "description": "Designing for scale: design reviews",
+      "eval": {
+        "template_id": "RT-REVIEW",
+        "template_version": "1.2",
+        "task": "Lead a design review with failure-mode analysis for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "D. Menon (Architect)"
+      }
+    },
+    {
+      "module_id": "MOD-MENT-01",
+      "title": "Mentoring and coaching essentials",
+      "hours": 5,
+      "skills": {
+        "Mentoring": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Mentoring and coaching essentials",
+      "eval": {
+        "template_id": "RT-QUIZ",
+        "template_version": "3.0",
+        "task": "Scenario assessment on coaching conversations for {context}",
+        "reviewer_role": "Manager",
+        "reviewer": ""
+      }
+    },
+    {
+      "module_id": "MOD-LEAD-01",
+      "title": "Leading small teams and roadmaps",
+      "hours": 6,
+      "skills": {
+        "Team Leadership": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Leading small teams and roadmaps",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Draft a one-quarter team roadmap for {context}",
+        "reviewer_role": "Manager",
+        "reviewer": ""
+      }
+    },
+    {
+      "module_id": "MOD-AWS-01",
+      "title": "AWS core services for developers",
+      "hours": 10,
+      "skills": {
+        "Cloud (AWS)": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "AWS core services for developers",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Deploy a sample service on AWS with IAM least privilege for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "N. Shah (Cloud SME)"
+      }
+    },
+    {
+      "module_id": "MOD-K8S-01",
+      "title": "Kubernetes fundamentals",
+      "hours": 8,
+      "skills": {
+        "Kubernetes": 2
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Kubernetes fundamentals",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Deploy and scale a sample app on a cluster for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "N. Shah (Cloud SME)"
+      }
+    },
+    {
+      "module_id": "MOD-K8S-02",
+      "title": "Deploying on EKS with Helm",
+      "hours": 8,
+      "skills": {
+        "Kubernetes": 3,
+        "CI/CD": 3
+      },
+      "prerequisites": [
+        "MOD-K8S-01"
+      ],
+      "mandatory": false,
+      "description": "Deploying on EKS with Helm",
+      "eval": {
+        "template_id": "RT-DEMO",
+        "template_version": "1.4",
+        "task": "Demo a Helm-based EKS deployment for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "N. Shah (Cloud SME)"
+      }
+    },
+    {
+      "module_id": "MOD-KAFKA-01",
+      "title": "Kafka concepts: producers and consumers",
+      "hours": 8,
+      "skills": {
+        "Apache Kafka": 2
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Kafka concepts: producers and consumers",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Build a producer and consumer with offset handling for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "P. Nambiar (Streaming SME)"
+      }
+    },
+    {
+      "module_id": "MOD-KAFKA-02",
+      "title": "Kafka in production: consumer groups and streams",
+      "hours": 8,
+      "skills": {
+        "Apache Kafka": 3
+      },
+      "prerequisites": [
+        "MOD-KAFKA-01"
+      ],
+      "mandatory": false,
+      "description": "Kafka in production: consumer groups and streams",
+      "eval": {
+        "template_id": "RT-DEMO",
+        "template_version": "1.4",
+        "task": "Demo consumer-group rebalancing and lag monitoring for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "P. Nambiar (Streaming SME)"
+      }
+    },
+    {
+      "module_id": "MOD-OBS-01",
+      "title": "Observability with Prometheus and Grafana",
+      "hours": 6,
+      "skills": {
+        "Observability": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "Observability with Prometheus and Grafana",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Build a latency and error-rate dashboard for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "N. Shah (Cloud SME)"
+      }
+    },
+    {
+      "module_id": "MOD-CICD-01",
+      "title": "CI/CD pipelines with GitHub Actions",
+      "hours": 5,
+      "skills": {
+        "CI/CD": 3
+      },
+      "prerequisites": [],
+      "mandatory": false,
+      "description": "CI/CD pipelines with GitHub Actions",
+      "eval": {
+        "template_id": "RT-HANDS-ON",
+        "template_version": "2.1",
+        "task": "Create a build-test-deploy pipeline for {context}",
+        "reviewer_role": "SME",
+        "reviewer": "N. Shah (Cloud SME)"
+      }
+    }
+  ],
+  "rubric_templates": [
+    {
+      "template_id": "RT-HANDS-ON",
+      "version": "2.1",
+      "type": "Hands-on task",
+      "pass_threshold": 70,
+      "status": "current",
+      "criteria": [
+        {
+          "name": "Correctness of solution",
+          "weight": 40
+        },
+        {
+          "name": "Code and design quality",
+          "weight": 30
+        },
+        {
+          "name": "Explanation and trade-offs",
+          "weight": 30
+        }
+      ]
+    },
+    {
+      "template_id": "RT-DEMO",
+      "version": "1.4",
+      "type": "PoC demo",
+      "pass_threshold": 75,
+      "status": "current",
+      "criteria": [
+        {
+          "name": "Working end-to-end demo",
+          "weight": 40
+        },
+        {
+          "name": "Meets performance target",
+          "weight": 30
+        },
+        {
+          "name": "Operational readiness",
+          "weight": 30
+        }
+      ]
+    },
+    {
+      "template_id": "RT-REVIEW",
+      "version": "1.2",
+      "type": "Design review",
+      "pass_threshold": 75,
+      "status": "current",
+      "criteria": [
+        {
+          "name": "Problem framing",
+          "weight": 30
+        },
+        {
+          "name": "Design soundness",
+          "weight": 40
+        },
+        {
+          "name": "Handling of failure modes",
+          "weight": 30
+        }
+      ]
+    },
+    {
+      "template_id": "RT-QUIZ",
+      "version": "3.0",
+      "type": "Scenario assessment",
+      "pass_threshold": 80,
+      "status": "current",
+      "criteria": [
+        {
+          "name": "Scenario accuracy",
+          "weight": 70
+        },
+        {
+          "name": "Policy awareness",
+          "weight": 30
+        }
+      ]
+    }
+  ],
+  "poc_guides": [
+    {
+      "doc_id": "GUIDE-KAFKA-POC",
+      "kind": "poc_guide",
+      "title": "Kafka streaming PoC checklist",
+      "text": "Define topics and partitions, size consumer groups, set retention, add consumer lag alerts with Prometheus, deploy on Kubernetes using Helm, and rehearse failure recovery before the stakeholder demo."
+    },
+    {
+      "doc_id": "GUIDE-EKS-POC",
+      "kind": "poc_guide",
+      "title": "EKS deployment guide for PoCs",
+      "text": "Use managed node groups on AWS EKS, deploy with Helm charts, wire GitHub Actions for CI/CD, and apply IAM roles for service accounts."
+    }
+  ]
+}

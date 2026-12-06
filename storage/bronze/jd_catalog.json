@@ -1,0 +1,202 @@
+{
+ "source": "jd_catalog",
+ "category": "Employee and role profiles",
+ "ingested_at": "2026-12-06T17:16:57",
+ "run_id": "RUN-20261206-171657-2527",
+ "checksum": "c489b943e97e10017164435eab60fd8ff2cc872032a78aaf0cd0ff7956f209ab",
+ "record_count": 2,
+ "payload": {
+  "taxonomy": {
+   "Java": [
+    "java",
+    "spring boot"
+   ],
+   "SQL": [
+    "sql",
+    "postgres",
+    "oracle"
+   ],
+   "SQL Performance Tuning": [
+    "query tuning",
+    "index tuning",
+    "execution plan",
+    "slow quer"
+   ],
+   "REST APIs": [
+    "rest api",
+    "restful",
+    "api design",
+    "openapi"
+   ],
+   "Legacy Batch Tooling": [
+    "batchctl",
+    "batch job",
+    "batch scheduler",
+    "month-end",
+    "legacy scheduler"
+   ],
+   "Billing Domain": [
+    "billing",
+    "invoice",
+    "reconciliation"
+   ],
+   "Stakeholder Management": [
+    "stakeholder",
+    "vendor sync",
+    "finance team",
+    "client call"
+   ],
+   "Process Documentation": [
+    "handoff",
+    "runbook",
+    "documentation",
+    "kt document"
+   ],
+   "System Design": [
+    "system design",
+    "architecture",
+    "design review",
+    "scalab"
+   ],
+   "Mentoring": [
+    "mentor",
+    "coaching",
+    "onboarding buddy"
+   ],
+   "Team Leadership": [
+    "team lead",
+    "ownership",
+    "roadmap",
+    "tech lead"
+   ],
+   "Cloud (AWS)": [
+    "aws",
+    "ec2",
+    "s3",
+    "cloud"
+   ],
+   "Kubernetes": [
+    "kubernetes",
+    "k8s",
+    "eks",
+    "helm"
+   ],
+   "Apache Kafka": [
+    "kafka",
+    "event streaming",
+    "consumer group",
+    "consumer lag"
+   ],
+   "Observability": [
+    "prometheus",
+    "grafana",
+    "tracing",
+    "observability"
+   ],
+   "CI/CD": [
+    "jenkins",
+    "ci/cd",
+    "github actions"
+   ],
+   "Security & Privacy": [
+    "dpdp",
+    "pii",
+    "security",
+    "data privacy"
+   ]
+  },
+  "jds": [
+   {
+    "jd_id": "JD-BE-L2",
+    "title": "Backend Engineer (L2)",
+    "version": "3.1",
+    "status": "current",
+    "valid_from": "2026-07-01",
+    "responsibilities": [
+     "Design, build and maintain Java Spring Boot services and REST APIs for the billing platform",
+     "Write and optimise SQL for reporting and reconciliation queries, including query tuning",
+     "Maintain month-end billing batch jobs and keep runbooks and handoff documentation up to date",
+     "Participate in code reviews and maintain CI/CD pipelines using Jenkins or GitHub Actions",
+     "Follow security and data privacy standards (DPDP) for customer data"
+    ],
+    "skills": {
+     "Java": 4,
+     "SQL": 3,
+     "SQL Performance Tuning": 2,
+     "REST APIs": 3,
+     "Billing Domain": 2,
+     "Legacy Batch Tooling": 2,
+     "CI/CD": 2,
+     "Process Documentation": 2,
+     "Security & Privacy": 2
+    }
+   },
+   {
+    "jd_id": "JD-BE-L2",
+    "title": "Backend Engineer (L2)",
+    "version": "3.0",
+    "status": "deprecated",
+    "valid_from": "2025-07-01",
+    "responsibilities": [
+     "Build Java services and REST APIs",
+     "Write SQL for reporting",
+     "Maintain billing batch jobs"
+    ],
+    "skills": {
+     "Java": 4,
+     "SQL": 3,
+     "REST APIs": 3,
+     "Billing Domain": 2,
+     "Legacy Batch Tooling": 2,
+     "CI/CD": 2
+    }
+   },
+   {
+    "jd_id": "JD-BE-L3",
+    "title": "Senior Backend Engineer (L3)",
+    "version": "2.0",
+    "status": "current",
+    "valid_from": "2026-04-01",
+    "responsibilities": [
+     "Own system design and design reviews for billing platform components with scalability goals",
+     "Mentor engineers and lead a small team, owning the quarterly roadmap",
+     "Drive SQL performance tuning and Java service architecture standards",
+     "Partner with stakeholders from finance and product on delivery commitments",
+     "Own cloud deployments on AWS with observability using Prometheus and Grafana"
+    ],
+    "skills": {
+     "Java": 5,
+     "SQL": 4,
+     "SQL Performance Tuning": 4,
+     "REST APIs": 4,
+     "System Design": 4,
+     "Mentoring": 3,
+     "Team Leadership": 3,
+     "Stakeholder Management": 3,
+     "Cloud (AWS)": 3,
+     "Observability": 3
+    }
+   },
+   {
+    "jd_id": "JD-PLAT-POC",
+    "title": "Streaming Platform PoC Engineer",
+    "version": "1.2",
+    "status": "current",
+    "valid_from": "2026-09-01",
+    "responsibilities": [
+     "Build event streaming prototypes on Kafka deployed to Kubernetes on AWS EKS",
+     "Instrument services with Prometheus and Grafana",
+     "Automate delivery with CI/CD"
+    ],
+    "skills": {
+     "Apache Kafka": 3,
+     "Kubernetes": 3,
+     "Cloud (AWS)": 3,
+     "Observability": 2,
+     "CI/CD": 3,
+     "Java": 3
+    }
+   }
+  ]
+ }
+}

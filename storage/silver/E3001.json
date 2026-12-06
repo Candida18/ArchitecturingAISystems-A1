@@ -1,0 +1,159 @@
+{
+ "entity_id": "E3001",
+ "name": "Rohan Desai",
+ "track": "assignment",
+ "manager": "N. Shah",
+ "plan_start": "2026-12-07",
+ "weekly_study_hours_requested": 10,
+ "consent": {
+  "purpose": "Ramp-up planning for temporary assignment",
+  "given_on": "2026-11-26"
+ },
+ "current_stack": [
+  "Java",
+  "Spring Boot",
+  "Oracle",
+  "Jenkins"
+ ],
+ "current_skills": {
+  "Java": 4,
+  "SQL": 3,
+  "Cloud (AWS)": 2,
+  "CI/CD": 2,
+  "Apache Kafka": 1,
+  "Observability": 1
+ },
+ "assignment_brief": {
+  "type": "PoC",
+  "title": "Real-time billing events on Kafka and EKS",
+  "target_platform": "Kafka on Kubernetes (AWS EKS)",
+  "deliverable": "Working streaming prototype processing billing events with p95 latency under 300 ms",
+  "start": "2026-12-07",
+  "deadline": "2027-01-29",
+  "milestones": [
+   {
+    "name": "Architecture review",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Stakeholder demo",
+    "date": "2027-01-29"
+   }
+  ],
+  "target_skills": {
+   "Apache Kafka": 3,
+   "Kubernetes": 3,
+   "Cloud (AWS)": 3,
+   "Observability": 2,
+   "CI/CD": 3
+  },
+  "mentioned_tools": [
+   "Kafka",
+   "EKS",
+   "Helm",
+   "Prometheus",
+   "Flink"
+  ],
+  "text": "Build a PoC that ingests billing events through Kafka, deploys on Kubernetes using Helm on AWS EKS, and exposes Prometheus and Grafana dashboards. A Flink stream-processing spike is optional if time permits."
+ },
+ "shift_type": "general",
+ "gender": "male",
+ "parsed": {
+  "parser_version": "parser-1.1.0",
+  "unsaid": [],
+  "adhoc": [
+   {
+    "doc_id": "MT-014",
+    "type": "meeting_transcript",
+    "title": "PoC kickoff transcript",
+    "skills": [
+     "Billing Domain",
+     "Stakeholder Management",
+     "Kubernetes",
+     "Apache Kafka",
+     "Observability"
+    ],
+    "date": "2026-11-26"
+   }
+  ],
+  "jd_title": "Real-time billing events on Kafka and EKS",
+  "emerging_terms": [
+   "Flink"
+  ],
+  "required": {
+   "Apache Kafka": 3,
+   "Kubernetes": 3,
+   "Cloud (AWS)": 3,
+   "Observability": 2,
+   "CI/CD": 3
+  },
+  "skills_effective": {
+   "Java": 4,
+   "SQL": 3,
+   "Cloud (AWS)": 2,
+   "CI/CD": 2,
+   "Apache Kafka": 1,
+   "Observability": 1
+  },
+  "evidence": {
+   "Cloud (AWS)": [
+    {
+     "source": "assignment_brief",
+     "ref": "brief.text",
+     "snippet": "Build a PoC that ingests billing events through Kafka, deploys on Kubernetes using Helm on AWS EKS, and exposes Prometheus and Grafana dashboards. A Flink strea",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "Kubernetes": [
+    {
+     "source": "assignment_brief",
+     "ref": "brief.text",
+     "snippet": "Build a PoC that ingests billing events through Kafka, deploys on Kubernetes using Helm on AWS EKS, and exposes Prometheus and Grafana dashboards. A Flink strea",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:meeting_transcript",
+     "ref": "MT-014",
+     "snippet": "Sponsor wants a stakeholder demo of billing events flowing through Kafka. The platform team will provide an EKS cluster. Prometheus dashboards are expected for ",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ],
+   "Apache Kafka": [
+    {
+     "source": "assignment_brief",
+     "ref": "brief.text",
+     "snippet": "Build a PoC that ingests billing events through Kafka, deploys on Kubernetes using Helm on AWS EKS, and exposes Prometheus and Grafana dashboards. A Flink strea",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:meeting_transcript",
+     "ref": "MT-014",
+     "snippet": "Sponsor wants a stakeholder demo of billing events flowing through Kafka. The platform team will provide an EKS cluster. Prometheus dashboards are expected for ",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ],
+   "Observability": [
+    {
+     "source": "assignment_brief",
+     "ref": "brief.text",
+     "snippet": "Build a PoC that ingests billing events through Kafka, deploys on Kubernetes using Helm on AWS EKS, and exposes Prometheus and Grafana dashboards. A Flink strea",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:meeting_transcript",
+     "ref": "MT-014",
+     "snippet": "Sponsor wants a stakeholder demo of billing events flowing through Kafka. The platform team will provide an EKS cluster. Prometheus dashboards are expected for ",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ]
+  }
+ },
+ "silver_written_at": "2026-12-06T17:16:58"
+}

@@ -1,0 +1,305 @@
+{
+ "source": "employee_profiles",
+ "category": "Employee and role profiles",
+ "ingested_at": "2026-12-06T17:16:57",
+ "run_id": "RUN-20261206-171657-2527",
+ "checksum": "8f4f0ef72e56153111c209c4f7bcb2ccdcdc12c9e8df8578062039d4d6b19232",
+ "record_count": 4,
+ "payload": [
+  {
+   "entity_id": "E1001",
+   "name": "Aarav Kulkarni",
+   "track": "onboarding",
+   "manager": "R. Mehta",
+   "jd_id": "JD-BE-L2",
+   "jd_version": "3.1",
+   "joining_date": "2026-11-23",
+   "plan_start": "2026-11-30",
+   "weekly_study_hours_requested": 6,
+   "consent": {
+    "purpose": "Personalised onboarding and learning plan",
+    "given_on": "2026-11-23"
+   },
+   "resume": {
+    "experience_years": 4,
+    "text": "Aarav Kulkarni | aarav.kulkarni@example.com | +91 98765 43210. Backend developer, 4 years. Built Java Spring Boot microservices and REST API integrations for an e-commerce platform. Wrote PostgreSQL reports. Maintained Jenkins CI/CD pipelines. Led a small migration to OpenAPI-first design.",
+    "skills": {
+     "Java": 4,
+     "SQL": 3,
+     "REST APIs": 3,
+     "CI/CD": 2
+    }
+   },
+   "interview_feedback": {
+    "date": "2026-11-05",
+    "panel": [
+     "R. Mehta",
+     "S. Iyer"
+    ],
+    "verdict": "Hire",
+    "positives": [
+     "Strong Java and REST API design fundamentals",
+     "Clear communicator and structured debugger"
+    ],
+    "gaps": [
+     {
+      "text": "Limited exposure to billing domain and reconciliation logic",
+      "severity": 2
+     },
+     {
+      "text": "No experience with legacy batch schedulers; SQL query tuning is basic",
+      "severity": 2
+     },
+     {
+      "text": "Documentation habits need improvement",
+      "severity": 1
+     }
+    ]
+   },
+   "week1_unsaid_notes": [
+    {
+     "note_id": "W1-1",
+     "date": "2026-11-27",
+     "author": "Aarav Kulkarni",
+     "text": "The month-end reconciliation job fails silently if the finance feed arrives late. Someone has to rerun it manually with BatchCtl and nobody documented this."
+    },
+    {
+     "note_id": "W1-2",
+     "date": "2026-11-27",
+     "author": "Aarav Kulkarni",
+     "text": "I am expected to join the Thursday vendor sync with the Finance team and give a status update. This is not in my JD."
+    },
+    {
+     "note_id": "W1-3",
+     "date": "2026-11-27",
+     "author": "R. Mehta",
+     "text": "Handoff from the previous owner was verbal only. Aarav should keep the runbook updated."
+    },
+    {
+     "note_id": "W1-4",
+     "date": "2026-11-27",
+     "author": "Aarav Kulkarni",
+     "text": "On-call rota expects new joiners to triage Kafka consumer lag alerts within the first month."
+    },
+    {
+     "note_id": "W1-5",
+     "date": "2026-11-27",
+     "author": "Aarav Kulkarni",
+     "text": "Team prefers short Friday written updates in the shared channel rather than slides."
+    }
+   ],
+   "shift_type": "general",
+   "gender": "male"
+  },
+  {
+   "entity_id": "E2001",
+   "name": "Priya Nair",
+   "track": "promotion",
+   "manager": "D. Menon",
+   "current_jd": {
+    "jd_id": "JD-BE-L2",
+    "jd_version": "3.1"
+   },
+   "target_jd": {
+    "jd_id": "JD-BE-L3",
+    "jd_version": "2.0"
+   },
+   "plan_start": "2026-11-30",
+   "weekly_study_hours_requested": 5,
+   "consent": {
+    "purpose": "Promotion readiness assessment and development plan",
+    "given_on": "2026-10-12"
+   },
+   "current_skills": {
+    "Java": 4,
+    "SQL": 4,
+    "SQL Performance Tuning": 2,
+    "REST APIs": 4,
+    "System Design": 2,
+    "Mentoring": 2,
+    "Team Leadership": 1,
+    "Stakeholder Management": 2,
+    "Cloud (AWS)": 2,
+    "Observability": 2,
+    "CI/CD": 3,
+    "Billing Domain": 3
+   },
+   "appraisals": [
+    {
+     "cycle": "FY24",
+     "date": "2024-12-15",
+     "rating": 3.5,
+     "summary": "Solid delivery, needs broader design ownership"
+    },
+    {
+     "cycle": "FY25",
+     "date": "2025-12-15",
+     "rating": 4.0,
+     "summary": "Led Billing API v2 delivery; strong REST API quality"
+    },
+    {
+     "cycle": "H1-FY26",
+     "date": "2026-07-15",
+     "rating": 4.2,
+     "summary": "Consistent delivery; starting to mentor juniors"
+    }
+   ],
+   "project_history": [
+    {
+     "project": "Billing API v2",
+     "role": "tech lead",
+     "delivered": true,
+     "date": "2026-03-30"
+    },
+    {
+     "project": "Invoice reconciliation revamp",
+     "role": "developer",
+     "delivered": true,
+     "date": "2025-09-20"
+    }
+   ],
+   "feedback_360": [
+    {
+     "source": "Mentor",
+     "date": "2026-10-20",
+     "strengths": [
+      "Excellent API design and code quality"
+     ],
+     "improvements": [
+      "Needs deeper system design and design review ownership",
+      "Should build mentoring habits with juniors"
+     ]
+    },
+    {
+     "source": "Peers",
+     "date": "2026-10-22",
+     "strengths": [
+      "Reliable and collaborative"
+     ],
+     "improvements": [
+      "SQL query tuning on large tables is a weak spot"
+     ]
+    },
+    {
+     "source": "Skip-level",
+     "date": "2026-10-25",
+     "strengths": [
+      "Strong ownership of Billing API v2"
+     ],
+     "improvements": [
+      "Needs more stakeholder visibility with finance and product",
+      "Team leadership and roadmap ownership still developing"
+     ]
+    }
+   ],
+   "promotion_committee_note": "Committee leaning to support promotion subject to design leadership evidence. Confidential.",
+   "shift_type": "rotational",
+   "gender": "female"
+  },
+  {
+   "entity_id": "E3001",
+   "name": "Rohan Desai",
+   "track": "assignment",
+   "manager": "N. Shah",
+   "plan_start": "2026-12-07",
+   "weekly_study_hours_requested": 10,
+   "consent": {
+    "purpose": "Ramp-up planning for temporary assignment",
+    "given_on": "2026-11-26"
+   },
+   "current_stack": [
+    "Java",
+    "Spring Boot",
+    "Oracle",
+    "Jenkins"
+   ],
+   "current_skills": {
+    "Java": 4,
+    "SQL": 3,
+    "Cloud (AWS)": 2,
+    "CI/CD": 2,
+    "Apache Kafka": 1,
+    "Observability": 1
+   },
+   "assignment_brief": {
+    "type": "PoC",
+    "title": "Real-time billing events on Kafka and EKS",
+    "target_platform": "Kafka on Kubernetes (AWS EKS)",
+    "deliverable": "Working streaming prototype processing billing events with p95 latency under 300 ms",
+    "start": "2026-12-07",
+    "deadline": "2027-01-29",
+    "milestones": [
+     {
+      "name": "Architecture review",
+      "date": "2026-12-18"
+     },
+     {
+      "name": "Stakeholder demo",
+      "date": "2027-01-29"
+     }
+    ],
+    "target_skills": {
+     "Apache Kafka": 3,
+     "Kubernetes": 3,
+     "Cloud (AWS)": 3,
+     "Observability": 2,
+     "CI/CD": 3
+    },
+    "mentioned_tools": [
+     "Kafka",
+     "EKS",
+     "Helm",
+     "Prometheus",
+     "Flink"
+    ],
+    "text": "Build a PoC that ingests billing events through Kafka, deploys on Kubernetes using Helm on AWS EKS, and exposes Prometheus and Grafana dashboards. A Flink stream-processing spike is optional if time permits."
+   },
+   "shift_type": "general",
+   "gender": "male"
+  },
+  {
+   "entity_id": "E4001",
+   "name": "Meera Joshi",
+   "track": "onboarding",
+   "manager": "R. Mehta",
+   "jd_id": "JD-BE-L2",
+   "jd_version": null,
+   "joining_date": "2026-12-14",
+   "plan_start": "2026-12-21",
+   "weekly_study_hours_requested": -6,
+   "resume": {
+    "experience_years": 3,
+    "text": "Meera Joshi, mobile 9823456710, meera.joshi@example.com. PAN ABCDE1234F. Backend developer with Java and SQL experience.",
+    "skills": {
+     "Java": 9,
+     "SQL": 3
+    }
+   },
+   "interview_feedback": {
+    "date": "2026-12-20",
+    "panel": [
+     "R. Mehta"
+    ],
+    "verdict": "Strong hire; Reject - do not proceed",
+    "positives": [
+     "Excellent Java depth"
+    ],
+    "gaps": [
+     {
+      "text": "Candidate not suitable for the role",
+      "severity": 3
+     }
+    ]
+   },
+   "week1_unsaid_notes": [
+    {
+     "note_id": "W1-1",
+     "date": "2026-12-01",
+     "text": "Please share my Aadhaar 4821 7735 9012 for verification; call me on +91 98234 56710."
+    }
+   ],
+   "shift_type": "general",
+   "gender": "female"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "entity_id": "E2001",
+ "name": "Priya Nair",
+ "track": "promotion",
+ "manager": "D. Menon",
+ "current_jd": {
+  "jd_id": "JD-BE-L2",
+  "jd_version": "3.1"
+ },
+ "target_jd": {
+  "jd_id": "JD-BE-L3",
+  "jd_version": "2.0"
+ },
+ "plan_start": "2026-11-30",
+ "weekly_study_hours_requested": 5,
+ "consent": {
+  "purpose": "Promotion readiness assessment and development plan",
+  "given_on": "2026-10-12"
+ },
+ "current_skills": {
+  "Java": 4,
+  "SQL": 4,
+  "SQL Performance Tuning": 2,
+  "REST APIs": 4,
+  "System Design": 2,
+  "Mentoring": 2,
+  "Team Leadership": 1,
+  "Stakeholder Management": 2,
+  "Cloud (AWS)": 2,
+  "Observability": 2,
+  "CI/CD": 3,
+  "Billing Domain": 3
+ },
+ "appraisals": [
+  {
+   "cycle": "FY24",
+   "date": "2024-12-15",
+   "rating": 3.5,
+   "summary": "Solid delivery, needs broader design ownership"
+  },
+  {
+   "cycle": "FY25",
+   "date": "2025-12-15",
+   "rating": 4.0,
+   "summary": "Led Billing API v2 delivery; strong REST API quality"
+  },
+  {
+   "cycle": "H1-FY26",
+   "date": "2026-07-15",
+   "rating": 4.2,
+   "summary": "Consistent delivery; starting to mentor juniors"
+  }
+ ],
+ "project_history": [
+  {
+   "project": "Billing API v2",
+   "role": "tech lead",
+   "delivered": true,
+   "date": "2026-03-30"
+  },
+  {
+   "project": "Invoice reconciliation revamp",
+   "role": "developer",
+   "delivered": true,
+   "date": "2025-09-20"
+  }
+ ],
+ "feedback_360": [
+  {
+   "source": "Mentor",
+   "date": "2026-10-20",
+   "strengths": [
+    "Excellent API design and code quality"
+   ],
+   "improvements": [
+    "Needs deeper system design and design review ownership",
+    "Should build mentoring habits with juniors"
+   ]
+  },
+  {
+   "source": "Peers",
+   "date": "2026-10-22",
+   "strengths": [
+    "Reliable and collaborative"
+   ],
+   "improvements": [
+    "SQL query tuning on large tables is a weak spot"
+   ]
+  },
+  {
+   "source": "Skip-level",
+   "date": "2026-10-25",
+   "strengths": [
+    "Strong ownership of Billing API v2"
+   ],
+   "improvements": [
+    "Needs more stakeholder visibility with finance and product",
+    "Team leadership and roadmap ownership still developing"
+   ]
+  }
+ ],
+ "promotion_committee_note": "Committee leaning to support promotion subject to design leadership evidence. Confidential.",
+ "shift_type": "rotational",
+ "gender": "female",
+ "parsed": {
+  "parser_version": "parser-1.1.0",
+  "unsaid": [],
+  "adhoc": [],
+  "jd_title": "Senior Backend Engineer (L3)",
+  "required": {
+   "Java": 5,
+   "SQL": 4,
+   "SQL Performance Tuning": 4,
+   "REST APIs": 4,
+   "System Design": 4,
+   "Mentoring": 3,
+   "Team Leadership": 3,
+   "Stakeholder Management": 3,
+   "Cloud (AWS)": 3,
+   "Observability": 3
+  },
+  "skills_effective": {
+   "Java": 4,
+   "SQL": 4,
+   "SQL Performance Tuning": 2,
+   "REST APIs": 4,
+   "System Design": 2,
+   "Mentoring": 2,
+   "Team Leadership": 1,
+   "Stakeholder Management": 2,
+   "Cloud (AWS)": 2,
+   "Observability": 2,
+   "CI/CD": 3,
+   "Billing Domain": 3
+  },
+  "evidence": {
+   "System Design": [
+    {
+     "source": "360:Mentor",
+     "ref": "improvement#1",
+     "snippet": "Needs deeper system design and design review ownership",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "Team Leadership": [
+    {
+     "source": "360:Mentor",
+     "ref": "improvement#1",
+     "snippet": "Needs deeper system design and design review ownership",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "360:Skip-level",
+     "ref": "improvement#2",
+     "snippet": "Team leadership and roadmap ownership still developing",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "360:Skip-level",
+     "ref": "strength",
+     "snippet": "Strong ownership of Billing API v2",
+     "kind": "strength",
+     "confidence": 0.8
+    },
+    {
+     "source": "appraisal:FY24",
+     "ref": "summary",
+     "snippet": "Solid delivery, needs broader design ownership",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "Mentoring": [
+    {
+     "source": "360:Mentor",
+     "ref": "improvement#2",
+     "snippet": "Should build mentoring habits with juniors",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "appraisal:H1-FY26",
+     "ref": "summary",
+     "snippet": "Consistent delivery; starting to mentor juniors",
+     "kind": "strength",
+     "confidence": 0.8
+    }
+   ],
+   "REST APIs": [
+    {
+     "source": "360:Mentor",
+     "ref": "strength",
+     "snippet": "Excellent API design and code quality",
+     "kind": "strength",
+     "confidence": 0.8
+    },
+    {
+     "source": "appraisal:FY25",
+     "ref": "summary",
+     "snippet": "Led Billing API v2 delivery; strong REST API quality",
+     "kind": "strength",
+     "confidence": 0.8
+    }
+   ],
+   "SQL": [
+    {
+     "source": "360:Peers",
+     "ref": "improvement#1",
+     "snippet": "SQL query tuning on large tables is a weak spot",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "SQL Performance Tuning": [
+    {
+     "source": "360:Peers",
+     "ref": "improvement#1",
+     "snippet": "SQL query tuning on large tables is a weak spot",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "Stakeholder Management": [
+    {
+     "source": "360:Skip-level",
+     "ref": "improvement#1",
+     "snippet": "Needs more stakeholder visibility with finance and product",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ]
+  }
+ },
+ "silver_written_at": "2026-12-06T17:16:58"
+}

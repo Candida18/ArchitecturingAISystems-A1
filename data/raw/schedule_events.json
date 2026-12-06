@@ -1,0 +1,30 @@
+[
+  {
+    "event_id": "EV-001",
+    "entity_id": "E1001",
+    "type": "release_crunch",
+    "name": "Two-week release crunch",
+    "received_at": "2026-12-04",
+    "start": "2026-12-07",
+    "end": "2026-12-18",
+    "hours_per_week": 1.5
+  },
+  {
+    "event_id": "EV-002",
+    "entity_id": "E2001",
+    "type": "leave",
+    "name": "Approved leave (2 weeks)",
+    "received_at": "2026-12-10",
+    "start": "2026-12-21",
+    "end": "2027-01-01",
+    "hours_per_week": 0
+  },
+  {
+    "event_id": "EV-003",
+    "entity_id": "E3001",
+    "type": "poc_deadline_shift",
+    "name": "PoC demo pulled forward by two weeks",
+    "received_at": "2026-12-21",
+    "new_deadline": "2027-01-15"
+  }
+]

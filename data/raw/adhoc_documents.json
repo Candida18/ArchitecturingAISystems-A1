@@ -1,0 +1,18 @@
+[
+  {
+    "doc_id": "KT-001",
+    "entity_id": "E1001",
+    "type": "kt_document",
+    "date": "2026-11-26",
+    "title": "Billing batch KT notes",
+    "text": "Month-end batch jobs run through BatchCtl. If the finance feed is late, the reconciliation step must be rerun after 9 pm. Runbook for the legacy scheduler is incomplete. Escalate to Finance team if invoice totals mismatch."
+  },
+  {
+    "doc_id": "MT-014",
+    "entity_id": "E3001",
+    "type": "meeting_transcript",
+    "date": "2026-11-26",
+    "title": "PoC kickoff transcript",
+    "text": "Sponsor wants a stakeholder demo of billing events flowing through Kafka. The platform team will provide an EKS cluster. Prometheus dashboards are expected for consumer lag. Rohan has no Kubernetes experience yet."
+  }
+]

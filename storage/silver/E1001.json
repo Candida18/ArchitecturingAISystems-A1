@@ -1,0 +1,383 @@
+{
+ "entity_id": "E1001",
+ "name": "Aarav Kulkarni",
+ "track": "onboarding",
+ "manager": "R. Mehta",
+ "jd_id": "JD-BE-L2",
+ "jd_version": "3.1",
+ "joining_date": "2026-11-23",
+ "plan_start": "2026-11-30",
+ "weekly_study_hours_requested": 6,
+ "consent": {
+  "purpose": "Personalised onboarding and learning plan",
+  "given_on": "2026-11-23"
+ },
+ "resume": {
+  "experience_years": 4,
+  "text": "Aarav Kulkarni | [EMAIL_MASKED] | [PHONE_MASKED]. Backend developer, 4 years. Built Java Spring Boot microservices and REST API integrations for an e-commerce platform. Wrote PostgreSQL reports. Maintained Jenkins CI/CD pipelines. Led a small migration to OpenAPI-first design.",
+  "skills": {
+   "Java": 4,
+   "SQL": 3,
+   "REST APIs": 3,
+   "CI/CD": 2
+  }
+ },
+ "interview_feedback": {
+  "date": "2026-11-05",
+  "panel": [
+   "R. Mehta",
+   "S. Iyer"
+  ],
+  "verdict": "Hire",
+  "positives": [
+   "Strong Java and REST API design fundamentals",
+   "Clear communicator and structured debugger"
+  ],
+  "gaps": [
+   {
+    "text": "Limited exposure to billing domain and reconciliation logic",
+    "severity": 2
+   },
+   {
+    "text": "No experience with legacy batch schedulers; SQL query tuning is basic",
+    "severity": 2
+   },
+   {
+    "text": "Documentation habits need improvement",
+    "severity": 1
+   }
+  ]
+ },
+ "week1_unsaid_notes": [
+  {
+   "note_id": "W1-1",
+   "date": "2026-11-27",
+   "author": "Aarav Kulkarni",
+   "text": "The month-end reconciliation job fails silently if the finance feed arrives late. Someone has to rerun it manually with BatchCtl and nobody documented this."
+  },
+  {
+   "note_id": "W1-2",
+   "date": "2026-11-27",
+   "author": "Aarav Kulkarni",
+   "text": "I am expected to join the Thursday vendor sync with the Finance team and give a status update. This is not in my JD."
+  },
+  {
+   "note_id": "W1-3",
+   "date": "2026-11-27",
+   "author": "R. Mehta",
+   "text": "Handoff from the previous owner was verbal only. Aarav should keep the runbook updated."
+  },
+  {
+   "note_id": "W1-4",
+   "date": "2026-11-27",
+   "author": "Aarav Kulkarni",
+   "text": "On-call rota expects new joiners to triage Kafka consumer lag alerts within the first month."
+  },
+  {
+   "note_id": "W1-5",
+   "date": "2026-11-27",
+   "author": "Aarav Kulkarni",
+   "text": "Team prefers short Friday written updates in the shared channel rather than slides."
+  }
+ ],
+ "shift_type": "general",
+ "gender": "male",
+ "parsed": {
+  "parser_version": "parser-1.1.0",
+  "unsaid": [
+   {
+    "note_id": "W1-1",
+    "text": "The month-end reconciliation job fails silently if the finance feed arrives late. Someone has to rerun it manually with BatchCtl and nobody documented this.",
+    "skills": [
+     "Legacy Batch Tooling",
+     "Billing Domain"
+    ],
+    "delta_skills": [],
+    "status": "covered_by_jd",
+    "nearest_jd_responsibility": "JD-BE-L2#3",
+    "similarity": 0.275,
+    "provenance": {
+     "source": "week1_unsaid_notes",
+     "author": "Aarav Kulkarni",
+     "date": "2026-11-27",
+     "parser": "parser-1.1.0"
+    },
+    "action": "already formalised in JD"
+   },
+   {
+    "note_id": "W1-2",
+    "text": "I am expected to join the Thursday vendor sync with the Finance team and give a status update. This is not in my JD.",
+    "skills": [
+     "Stakeholder Management"
+    ],
+    "delta_skills": [
+     "Stakeholder Management"
+    ],
+    "status": "unsaid_delta",
+    "nearest_jd_responsibility": "JD-BE-L2#1",
+    "similarity": 0.0,
+    "provenance": {
+     "source": "week1_unsaid_notes",
+     "author": "Aarav Kulkarni",
+     "date": "2026-11-27",
+     "parser": "parser-1.1.0"
+    },
+    "action": "add responsibility delta to plan"
+   },
+   {
+    "note_id": "W1-3",
+    "text": "Handoff from the previous owner was verbal only. Aarav should keep the runbook updated.",
+    "skills": [
+     "Process Documentation"
+    ],
+    "delta_skills": [],
+    "status": "covered_by_jd",
+    "nearest_jd_responsibility": "JD-BE-L2#3",
+    "similarity": 0.426,
+    "provenance": {
+     "source": "week1_unsaid_notes",
+     "author": "R. Mehta",
+     "date": "2026-11-27",
+     "parser": "parser-1.1.0"
+    },
+    "action": "already formalised in JD"
+   },
+   {
+    "note_id": "W1-4",
+    "text": "On-call rota expects new joiners to triage Kafka consumer lag alerts within the first month.",
+    "skills": [
+     "Apache Kafka"
+    ],
+    "delta_skills": [
+     "Apache Kafka"
+    ],
+    "status": "unsaid_delta",
+    "nearest_jd_responsibility": "JD-BE-L2#3",
+    "similarity": 0.135,
+    "provenance": {
+     "source": "week1_unsaid_notes",
+     "author": "Aarav Kulkarni",
+     "date": "2026-11-27",
+     "parser": "parser-1.1.0"
+    },
+    "action": "add responsibility delta to plan"
+   },
+   {
+    "note_id": "W1-5",
+    "text": "Team prefers short Friday written updates in the shared channel rather than slides.",
+    "skills": [],
+    "delta_skills": [],
+    "status": "unclassified",
+    "nearest_jd_responsibility": "JD-BE-L2#1",
+    "similarity": 0.0,
+    "provenance": {
+     "source": "week1_unsaid_notes",
+     "author": "Aarav Kulkarni",
+     "date": "2026-11-27",
+     "parser": "parser-1.1.0"
+    },
+    "action": "route to L&D partner review (informal norm)"
+   }
+  ],
+  "adhoc": [
+   {
+    "doc_id": "KT-001",
+    "type": "kt_document",
+    "title": "Billing batch KT notes",
+    "skills": [
+     "Legacy Batch Tooling",
+     "Billing Domain",
+     "Stakeholder Management",
+     "Process Documentation"
+    ],
+    "date": "2026-11-26"
+   }
+  ],
+  "jd_title": "Backend Engineer (L2)",
+  "required": {
+   "Java": 4,
+   "SQL": 3,
+   "SQL Performance Tuning": 2,
+   "REST APIs": 3,
+   "Billing Domain": 2,
+   "Legacy Batch Tooling": 2,
+   "CI/CD": 2,
+   "Process Documentation": 2,
+   "Security & Privacy": 2,
+   "Stakeholder Management": 2,
+   "Apache Kafka": 2
+  },
+  "skills_effective": {
+   "Java": 4,
+   "SQL": 2,
+   "REST APIs": 3,
+   "CI/CD": 2,
+   "Billing Domain": 0,
+   "SQL Performance Tuning": 0,
+   "Legacy Batch Tooling": 0
+  },
+  "evidence": {
+   "Java": [
+    {
+     "source": "resume",
+     "ref": "resume.text",
+     "snippet": "Aarav Kulkarni | [EMAIL_MASKED] | [PHONE_MASKED]. Backend developer, 4 years. Built Java Spring Boot microservices and REST API integrations for an e-commerce p",
+     "kind": "strength",
+     "confidence": 0.8
+    },
+    {
+     "source": "interview",
+     "ref": "positive#1",
+     "snippet": "Strong Java and REST API design fundamentals",
+     "kind": "strength",
+     "confidence": 0.8
+    }
+   ],
+   "SQL": [
+    {
+     "source": "resume",
+     "ref": "resume.text",
+     "snippet": "Aarav Kulkarni | [EMAIL_MASKED] | [PHONE_MASKED]. Backend developer, 4 years. Built Java Spring Boot microservices and REST API integrations for an e-commerce p",
+     "kind": "strength",
+     "confidence": 0.8
+    },
+    {
+     "source": "interview",
+     "ref": "gap#2",
+     "snippet": "No experience with legacy batch schedulers; SQL query tuning is basic",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "REST APIs": [
+    {
+     "source": "resume",
+     "ref": "resume.text",
+     "snippet": "Aarav Kulkarni | [EMAIL_MASKED] | [PHONE_MASKED]. Backend developer, 4 years. Built Java Spring Boot microservices and REST API integrations for an e-commerce p",
+     "kind": "strength",
+     "confidence": 0.8
+    },
+    {
+     "source": "interview",
+     "ref": "positive#1",
+     "snippet": "Strong Java and REST API design fundamentals",
+     "kind": "strength",
+     "confidence": 0.8
+    }
+   ],
+   "CI/CD": [
+    {
+     "source": "resume",
+     "ref": "resume.text",
+     "snippet": "Aarav Kulkarni | [EMAIL_MASKED] | [PHONE_MASKED]. Backend developer, 4 years. Built Java Spring Boot microservices and REST API integrations for an e-commerce p",
+     "kind": "strength",
+     "confidence": 0.8
+    }
+   ],
+   "Billing Domain": [
+    {
+     "source": "interview",
+     "ref": "gap#1",
+     "snippet": "Limited exposure to billing domain and reconciliation logic",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "week1_unsaid",
+     "ref": "W1-1",
+     "snippet": "The month-end reconciliation job fails silently if the finance feed arrives late. Someone has to rerun it manually with BatchCtl and nobody documented this.",
+     "kind": "unsaid_confirms_jd",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:kt_document",
+     "ref": "KT-001",
+     "snippet": "Month-end batch jobs run through BatchCtl. If the finance feed is late, the reconciliation step must be rerun after 9 pm. Runbook for the legacy scheduler is in",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ],
+   "SQL Performance Tuning": [
+    {
+     "source": "interview",
+     "ref": "gap#2",
+     "snippet": "No experience with legacy batch schedulers; SQL query tuning is basic",
+     "kind": "gap",
+     "confidence": 0.8
+    }
+   ],
+   "Legacy Batch Tooling": [
+    {
+     "source": "interview",
+     "ref": "gap#2",
+     "snippet": "No experience with legacy batch schedulers; SQL query tuning is basic",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "week1_unsaid",
+     "ref": "W1-1",
+     "snippet": "The month-end reconciliation job fails silently if the finance feed arrives late. Someone has to rerun it manually with BatchCtl and nobody documented this.",
+     "kind": "unsaid_confirms_jd",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:kt_document",
+     "ref": "KT-001",
+     "snippet": "Month-end batch jobs run through BatchCtl. If the finance feed is late, the reconciliation step must be rerun after 9 pm. Runbook for the legacy scheduler is in",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ],
+   "Process Documentation": [
+    {
+     "source": "interview",
+     "ref": "gap#3",
+     "snippet": "Documentation habits need improvement",
+     "kind": "gap",
+     "confidence": 0.8
+    },
+    {
+     "source": "week1_unsaid",
+     "ref": "W1-3",
+     "snippet": "Handoff from the previous owner was verbal only. Aarav should keep the runbook updated.",
+     "kind": "unsaid_confirms_jd",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:kt_document",
+     "ref": "KT-001",
+     "snippet": "Month-end batch jobs run through BatchCtl. If the finance feed is late, the reconciliation step must be rerun after 9 pm. Runbook for the legacy scheduler is in",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ],
+   "Stakeholder Management": [
+    {
+     "source": "week1_unsaid",
+     "ref": "W1-2",
+     "snippet": "I am expected to join the Thursday vendor sync with the Finance team and give a status update. This is not in my JD.",
+     "kind": "unsaid",
+     "confidence": 0.8
+    },
+    {
+     "source": "adhoc:kt_document",
+     "ref": "KT-001",
+     "snippet": "Month-end batch jobs run through BatchCtl. If the finance feed is late, the reconciliation step must be rerun after 9 pm. Runbook for the legacy scheduler is in",
+     "kind": "evidence",
+     "confidence": 0.8
+    }
+   ],
+   "Apache Kafka": [
+    {
+     "source": "week1_unsaid",
+     "ref": "W1-4",
+     "snippet": "On-call rota expects new joiners to triage Kafka consumer lag alerts within the first month.",
+     "kind": "unsaid",
+     "confidence": 0.8
+    }
+   ]
+  }
+ },
+ "silver_written_at": "2026-12-06T17:16:58"
+}
